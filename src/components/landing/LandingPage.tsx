@@ -8,6 +8,7 @@ import { HowItWorks } from './HowItWorks';
 import { Pricing } from './Pricing';
 import { CTA } from './CTA';
 import { Footer } from './Footer';
+import StudioPill from '../StudioPill';
 
 export const LandingPage: React.FC = () => {
   return (
@@ -21,6 +22,7 @@ export const LandingPage: React.FC = () => {
       <Pricing />
       <CTA />
       <Footer />
+      <StudioPill />
     </div>
   );
 };
